@@ -2,7 +2,7 @@ var NUMBER = "918850124145"; // WhatsApp number: country code + number, no + or 
 
 /* ---------- Prices ---------- */
 var ONCE_PRICE = 1500;
-var WEEKLY_PRICES = {4: 4000, 6: 6000, 8: 9000, 12: 12000, 16: 15000, 20: 18000, 24: 21000}; // 24 weeks: please confirm
+var WEEKLY_PRICES = {4: 3500, 8: 6000, 12: 9000, 16: 12000, 20: 15000, 24: 18000}; 
 
 function $(id){return document.getElementById(id)}
 function link(t){return "https://wa.me/" + NUMBER + "?text=" + encodeURIComponent(t)}
