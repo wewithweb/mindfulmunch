@@ -857,3 +857,38 @@ footer .social a:hover{text-decoration:underline}
     place-items: center;
     margin-bottom: 10px
 }
+/* ---------- New Year offer ---------- */
+.offer{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 16px;background:var(--green-d);color:#fff;text-align:center;text-decoration:none;padding:12px 16px}
+.offer strong{color:#ffd66b;font-size:20px}
+.offer span{background:#ffd66b;color:var(--ink);font-weight:700;padding:3px 12px;border-radius:999px;font-size:15px}
+.offer-box{max-width:940px;margin:0 auto 40px;background:var(--green-d);color:#fff;text-align:center;border:3px dashed #ffd66b;border-radius:20px;padding:22px 16px}
+.offer-box h2{color:#ffd66b;font-size:clamp(26px,4vw,38px)}
+.offer-box p{margin:8px 0 0;font-weight:700;font-size:19px}
+.offer[hidden],.offer-box[hidden],.was[hidden]{display:none}
+.was{text-align:center;margin:10px 0 0;color:var(--muted)}
+.was b{margin-left:8px;background:#ffd66b;color:var(--ink);padding:2px 10px;border-radius:999px;font-size:13px}
+
+/* ---------- Testimonials ---------- */
+.reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.review{margin:0;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:20px 20px 20px 4px;padding:24px}
+.stars{color:#e8a317;letter-spacing:3px}
+.review blockquote{margin:12px 0 16px}
+.review figcaption{margin-top:auto;color:var(--muted);font-size:15px}
+.review figcaption b{color:var(--ink)}
+@media (max-width:760px){.reviews{grid-template-columns:1fr}}
+
+/* ---------- Offer countdown ---------- */
+.count{display:flex;justify-content:center;gap:10px;margin-top:10px;font-size:13px}
+.count div{background:#fff;color:var(--ink);border-radius:12px;padding:8px 4px;width:76px}
+.count b{display:block;font:800 30px/1.2 "Bricolage Grotesque",sans-serif;color:var(--green);font-variant-numeric:tabular-nums}
+
+/* ---------- Winter theme (remove class="winter" on <body> to turn off) ---------- */
+body.winter{--bg:#f3f8f9;--line:#d3e5e4;--hero:#e0f0ec}
+.winter .hero{position:relative;padding-bottom:96px;background:linear-gradient(180deg,#d6ebf0,var(--hero))}
+.winter .hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:44px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 44' preserveAspectRatio='none'%3E%3Cpath fill='%23f3f8f9' d='M0 22C50 0 100 4 150 22S250 40 300 18 370 8 400 22V44H0Z'/%3E%3C/svg%3E") 0 0/400px 44px repeat-x}
+.winter .plate{box-shadow:0 0 0 14px #fff,0 0 30px 18px #c5e2ec}
+.winter .card{border-top:5px solid #cfe7ef}
+.snow{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:25}
+.snow span{position:absolute;top:-24px;color:#8fc3da;opacity:.65;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(40px,110vh) rotate(360deg)}}
+@media (max-width:760px){.winter .plate{box-shadow:0 0 0 10px #fff,0 0 22px 13px #c5e2ec}}

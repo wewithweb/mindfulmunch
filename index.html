@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="form.css">
 </head>
 
-<body>
+<body class="winter">
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="wa" viewBox="0 0 24 24">
       <path
@@ -30,12 +30,13 @@
           fill="currentColor" stroke="none"/>
 </symbol>
 </svg>
+  <a class="offer" href="#plan"><strong>🎉 New Year Offer: 25% OFF</strong><span>1st to 7th January 2027 only</span></a>
   <header>
     <div class="wrap">
       <a class="logo" href="#top">Mindful<span>Munch</span></a>
       <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"
         aria-controls="menu"><span></span><span></span><span></span></button>
-      <nav id="menu"><a href="#services">Services</a><a href="#how">How it works</a><a href="#plan">Plans</a></nav>
+      <nav id="menu"><a href="#services">Services</a><a href="#how">How it works</a><a href="#plan">Plans</a><a href="#reviews">Reviews</a></nav>
     </div>
   </header>
 
@@ -169,11 +170,23 @@
 
     <section id="plan">
       <div class="wrap">
+        <div class="offer-box">
+          <h2>New Year Offer: 25% off all plans</h2>
+          <p id="offer-when">Valid only from 1st to 7th January 2027</p>
+          <p id="count-label">Offer begins in</p>
+          <div class="count" id="count" role="timer" aria-labelledby="count-label">
+            <div><b id="cd">0</b>Days</div>
+            <div><b id="ch">00</b>Hours</div>
+            <div><b id="cm">00</b>Minutes</div>
+            <div><b id="cs">00</b>Seconds</div>
+          </div>
+        </div>
         <div class="plans">
 
           <div class="plan">
             <span class="tag">Get started</span>
             <h3>Personalised Diet Plan</h3>
+            <p class="was" hidden><s>₹1,500</s> <b>25% off</b></p>
             <div class="price">₹1,500</div>
             <p class="per">One-time consultation with diet plan</p>
             <ul>
@@ -190,7 +203,8 @@
           <div class="plan">
             <span class="tag">Complete program</span>
             <h3>Weekly Diet Plan</h3>
-            <div class="price" id="wprice">₹4,000</div>
+            <p class="was" hidden><s id="wwas">₹3,500</s> <b>25% off</b></p>
+            <div class="price" id="wprice">₹3,500</div>
             <p class="per">for <span id="wper">4 weeks</span></p>
             <ul>
               <li>Weekly one-on-one check-ins</li>
@@ -219,6 +233,37 @@
       </div>
     </section>
 
+
+    <section id="reviews">
+      <div class="wrap">
+        <div class="head">
+          <h2>What our clients say</h2>
+        </div>
+        <div class="reviews">
+          <figure class="review">
+            <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>It was really a great experience. Learned many new things about diet. Ma’am was very polite and genuine through the process. Thank you so much.</blockquote>
+            <figcaption><b>Neha Agarwal</b>, Mumbai</figcaption>
+          </figure>
+          <figure class="review">
+            <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>Diet recommended was perfect and I reduced almost 15 pounds in 8 week program. I appreciate for helping me and strongly recommend her if anyone wants to start with healthy habits.</blockquote>
+            <figcaption><b>Swathi Tej</b>, US</figcaption>
+          </figure>
+          <figure class="review">
+            <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>It was a great experience to lose weight with such delicious and fulfilling meals. I am grateful to Ma’am for the same. Have lost 6kgs in a month, and a lot of inches have shredded. Thanks.</blockquote>
+            <figcaption><b>Gausia Adoni</b>, Mumbai (Pune)</figcaption>
+          </figure>
+          <figure class="review">
+            <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>Ma’am knows her client in and out. She supports in all your ups and downs to make sure that you achieve your goals.</blockquote>
+            <figcaption><b>Prajina</b>, UK</figcaption>
+          </figure>
+        </div>
+        <p class="note">Individual results vary.</p>
+      </div>
+    </section>
 
     <section class="faq">
       <div class="wrap" style="max-width:720px">
